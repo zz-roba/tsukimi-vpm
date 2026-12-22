@@ -105,6 +105,26 @@
           },
           "url": "https://github.com/zz-roba/tsukimi-vpm/releases/download/v0.10.2/com.tsukimicode.udon-tools-0.10.2-vpm.zip",
           "zipSHA256": "9c3790ad0cafbdeed4c3860f8afaf473c84007063d0b40aa1983f391a706d325"
+        },
+        "0.11.0": {
+          "name": "com.tsukimicode.udon-tools",
+          "displayName": "TsukimiSharp(T#)",
+          "version": "0.11.0",
+          "unity": "2022.3",
+          "description": "VRChatのUdon向けのC#コンパイラ(interface/ジェネリクス/リアクティブ宣言/GPU実行/ユニットテスト)。extern削減の最適化とAI向け静的解析サーバ(MCP)を同梱。",
+          "author": {
+            "name": "TsukimiCode",
+            "url": "https://github.com/zz-roba"
+          },
+          "documentationUrl": "https://tsukimi-reference.pages.dev/reference/",
+          "license": "Proprietary",
+          "licensesUrl": "https://github.com/zz-roba/tsukimi-vpm/blob/main/LICENSE.md",
+          "changelogUrl": "https://github.com/zz-roba/tsukimi-vpm/releases/tag/v0.11.0",
+          "vpmDependencies": {
+            "com.vrchat.worlds": ">=3.10.4"
+          },
+          "url": "https://github.com/zz-roba/tsukimi-vpm/releases/download/v0.11.0/com.tsukimicode.udon-tools-0.11.0-vpm.zip",
+          "zipSHA256": "322e85c05c309ac396f4f32d26adbb82aa28ee4fc2e412086e90477a9437560e"
         }
       }
     }
